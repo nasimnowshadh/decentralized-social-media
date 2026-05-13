@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🔝 HEADER -->
+<div class="header">
+    <h2>📸 Social Feed</h2>
+
+    <div>
+        <button onclick="toggleDarkMode()">🌙</button>
+        <button onclick="logout()">Logout</button>
+    </div>
+</div>
+
+<!-- 📦 FEED (POSTS FIRST like Instagram) -->
+<div id="posts" class="feed"></div>
+
+<!-- ➕ BOTTOM POST BOX -->
+<div class="post-box">
+
+    <input type="text" id="user" placeholder="Your Name">
+
+    <input type="text" id="content" placeholder="What's on your mind?">
+
+    <input type="file" id="image">
+
+    <button onclick="addPost()">Post</button>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

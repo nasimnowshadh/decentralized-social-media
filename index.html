@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blockchain Social Media</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🚀 Blockchain Social Media</h1>
+
+    <!-- 🌙 Dark Mode -->
+    <button class="toggle-btn" onclick="toggleDarkMode()">🌙 Toggle Dark Mode</button>
+
+    <!-- 🔐 Auth -->
+    <h2>Login / Register</h2>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <br>
+    <button onclick="register()">Register</button>
+    <button onclick="login()">Login</button>
+
+    <hr>
+
+    <!-- 📝 Post -->
+    <h2>Create Post</h2>
+    <input type="text" id="user" placeholder="Your Name">
+    <textarea id="content" placeholder="Write something..."></textarea>
+    <br>
+    <button class="post-btn" onclick="addPost()">Post</button>
+
+    <!-- 🔍 Search -->
+    <h3>Search</h3>
+    <input type="text" id="search" placeholder="Search..." onkeyup="searchPosts()">
+
+    <!-- 📦 Posts -->
+    <h2>All Posts</h2>
+    <div id="posts"></div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
